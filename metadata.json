@@ -1,0 +1,8 @@
+{
+  "name": "Remix とりさんすうバトル",
+  "description": "7さいからの □（しかく）の けいさんバトルゲーム！ひよこから にわとり、フェニックスへと しんかして てきを たおそう！",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
